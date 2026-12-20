@@ -3011,6 +3011,53 @@ input, select, textarea {
 				width: 16em;
 			}
 
+		.spotlight .profile-column {
+			-moz-align-self: -moz-flex-start;
+			-webkit-align-self: flex-start;
+			-ms-align-self: flex-start;
+			align-self: flex-start;
+			margin-left: 4em;
+			text-align: left;
+		}
+
+			.spotlight .profile-column .image {
+				margin-left: 0;
+				margin-bottom: 0;
+			}
+
+		.spotlight .profile-links {
+			list-style: none;
+			margin: 1em 0 0;
+			padding: 0;
+			text-align: center;
+		}
+
+			.spotlight .profile-links li {
+				margin: 0.35em 0;
+			}
+
+			.spotlight .profile-links .icon {
+				margin-right: 0.5em;
+				text-align: center;
+				width: 1em;
+			}
+
+			.spotlight .profile-links .fa-github {
+				color: #181717;
+			}
+
+			.spotlight .profile-links .fa-envelope {
+				color: #d44638;
+			}
+
+			.spotlight .profile-links .fa-orcid {
+				color: #a6ce39;
+			}
+
+			.spotlight .profile-links .fa-book {
+				color: #245ca6;
+			}
+
 		@media screen and (max-width: 980px) {
 
 			.spotlight {
@@ -3041,6 +3088,15 @@ input, select, textarea {
 						justify-content: center;
 						width: calc(100% + 1em);
 					}
+
+				.spotlight .profile-column {
+					-moz-align-self: auto;
+					-webkit-align-self: auto;
+					-ms-align-self: auto;
+					align-self: auto;
+					margin-left: 0;
+					margin-bottom: 2em;
+				}
 
 				.spotlight .image {
 					-moz-flex: 0 1 auto;

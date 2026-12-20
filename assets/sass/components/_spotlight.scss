@@ -39,6 +39,50 @@
 			}
 		}
 
+		.profile-column {
+			@include vendor('align-self', 'flex-start');
+			margin-left: 4em;
+			text-align: left;
+
+			.image {
+				margin-left: 0;
+				margin-bottom: 0;
+			}
+		}
+
+		.profile-links {
+			list-style: none;
+			margin: 1em 0 0;
+			padding: 0;
+			text-align: center;
+
+			li {
+				margin: 0.35em 0;
+			}
+
+			.icon {
+				margin-right: 0.5em;
+				text-align: center;
+				width: 1em;
+			}
+
+			.fa-github {
+				color: #181717;
+			}
+
+			.fa-envelope {
+				color: #d44638;
+			}
+
+			.fa-orcid {
+				color: #a6ce39;
+			}
+
+			.fa-book {
+				color: #245ca6;
+			}
+		}
+
 		@include breakpoint('<=medium') {
 			@include vendor('flex-direction', 'column-reverse');
 			text-align: center;
@@ -62,6 +106,12 @@
 					@include vendor('justify-content', 'center');
 					width: calc(100% + #{_size(element-margin) * 0.5});
 				}
+			}
+
+			.profile-column {
+				@include vendor('align-self', 'auto');
+				margin-left: 0;
+				margin-bottom: _size(element-margin);
 			}
 
 			.image {

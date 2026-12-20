@@ -6,7 +6,7 @@
 -->
 <html>
 	<head>
-		<title>Stellar by HTML5 UP</title>
+		<title>Bob Aubouin--Pairault</title>
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
 		<link rel="stylesheet" href="assets/css/main.css" />
@@ -21,17 +21,17 @@
 					<header id="header" class="alt">
 						<span class="logo"><img src="images/logo.svg" alt="" /></span>
 						<h1>Bob Aubouin--Pairault</h1>
-						<p>PhD student at Gipsa-Lab<br />
-						working on Anesthesia modeling.</p>
+						<p>Postdoctoral researcher at Inria Grenoble, team CTRL-A<br />
+						Interested in control, data, and biomedical applications</p>
 					</header>
 
 				<!-- Nav -->
 					<nav id="nav">
 						<ul>
 							<li><a href="#intro" class="active">Introduction</a></li>
-							<!-- <li><a href="#science"> Anesthesia and control community</a></li>-->
-							<li><a href="#publi"> Research </a></li>
-							<li><a href="#teach"> Other </a></li>
+							<!-- <li><a href="#science">Anesthesia and control community</a></li>-->
+							<li><a href="#publi">Research</a></li>
+							<li><a href="#teach">Other</a></li>
 						</ul>
 					</nav>
 
@@ -45,14 +45,40 @@
 										<header class="major">
 											<h2>About me</h2>
 										</header>
-										<p> I am a PhD student at Gipsa-Lab in the team MODUS (Modelling and Optimal Decision for Uncertain Systems). My thesis is entitled "Data-based anesthesia process modelling for online monitoring and prediction" and is under the supervision of Thao Dang and Mirko Fiacchini. My research interests include Model Predictive Control, the use of Machine Learning for complex systems modelling, and Set Theory for robust control. <br />
-										<br />
-										I graduated from Ecole Centrale de Lyon and Université Claude-Bernard in Engineering and Control Theory in 2021.</p>
+										<p>
+											I am Bob, a postdoctoral researcher working on control, data, and formal verification to improve clinical devices. Most of my previous work focused on designing and evaluating digital tools for anesthesia practice. I recently shifted toward the more theoretical subject of controlling networks of dynamical systems and would like to apply these results in biomedical applications.
+										</p>
+
+										<header class="major">
+											<h2>Bio</h2>
+										</header>
+
+											I was born in the south of France, in Perpignan, where I studied until 2027, when I moved to Lyon. In 2021, I received my engineering diploma from <em>École Centrale de Lyon</em> together with a master's degree in control theory from <em>Université Claude Bernard Lyon 1</em>. I completed these studies with a master's thesis at the <em>IMS Laboratory in Bordeaux</em>, supervised by <strong>Christophe Combastel</strong> and <strong>Arthur Perodou</strong>.<br />
+											<br />
+
+											In 2024, I defended my Ph.D. in mathematics and computer science under the supervision of <strong>Mirko Fiacchini</strong> and <strong>Thao Dang</strong> at <em>Gipsa-Lab</em> in Grenoble. During those three years, we worked closely with anesthesiologists on several aspects of anesthesia: modeling, identification, control, detection, and prediction.<br />
+											<br />
+
+											I then completed a one-year postdoctoral position at <em>LAMIH</em> in Valenciennes with <strong>Kaouther Moussa</strong> and <strong>Mazen Alamir</strong>, where I continued my work on anesthesiology, with a focus on alarm systems.<br />
+											<br />
+
+											I am now working with the CTRL-A team at <em>Inria Grenoble</em>. Together with <strong>Sophie Cerf</strong>, <strong>Simon Bliudze</strong>, and <strong>Olga Kouchnarenko</strong>, I use tools from formal verification and control theory to study networks of dynamical systems whose components can be divided, connected, or disconnected.<br />
+											<br />
+
 										<ul class="actions">
-											<li><a href="documents/Academic_CV_Bob.pdf" class="button">Download my resumé</a></li>
+											<li><a href="documents/Academic_CV_Bob.pdf" class="button">Download my CV</a></li>
 										</ul>
 									</div>
-									<span class="image"><img src="images/moi.jpg" alt="" /></span>
+									<div class="profile-column">
+										<span class="image"><img src="images/moi.png" alt="Portrait of Bob Aubouin-Pairault" /></span>
+										<ul class="profile-links">
+											<li><a href="https://github.com/BobAubouin" target="_blank" rel="noopener noreferrer"><span class="icon brands fa-github" aria-hidden="true"></span>GitHub</a></li>
+											<li><a href="mailto:bob.aubouin--pairault@inria.fr"><span class="icon solid fa-envelope" aria-hidden="true"></span>Email</a></li>
+											<li><a href="https://orcid.org/0000-0003-0029-438X" target="_blank" rel="noopener noreferrer"><span class="icon brands fa-orcid" aria-hidden="true"></span>ORCID</a></li>
+											<li><a href="https://cv.hal.science/bob-aubouin-pairault" target="_blank" rel="noopener noreferrer"><span class="icon solid fa-book" aria-hidden="true"></span>HAL profile</a></li>
+										</ul>
+									</div>
+
 								</div>
 							</section>
 
@@ -88,30 +114,29 @@
 						<!-- Second Section -->
 							<section id="publi" class="main special">
 								<header class="major">
-									<h2> Research </h2>
+									<h2>Research</h2>
 								</header>
 								<ul class="features">
 									<li>
-										<span class="image"><img src="images/state_traj.png" alt="" width="318" height="250" /></span>
-										<h3>Robust MPS Resilient to DoS attacks</h3>
-										<p> Result of my master thesis at the IMS laboratory (Bordeaux). This work proposes a tube-based MPC also resilient to Deny of Services attacks on the controller-actuator channel. </p>
-										<a href=# class="button">Pdf</a>
-										<a href=# class="button">Cite</a> 
+										<span class="image"><img src="images/map_framing.png" alt="" width="318" height="150" /></span>
+										<h3><strong>Drug dosage</strong></h3>
+										<p>During my thesis, we developed an algorithm to automatically administer drugs during anesthesia. Our idea was to identify patient sensitivity during induction and use this information to maintain hypnosis during surgery. We used moving-horizon estimation and extended Kalman filters for estimation, and model predictive control for control. We also developed an extensive open-source simulator to validate our approach and provide a clear benchmark.</p>
 									</li>
 									<li>
-										<span class="image"><img src="images/surface.png" alt="" width="318" height="250" /></span>
-										<h3> Anesthesia Modeling </h3>
-										<p> This will be a proposition of model for BIS and Mean Arterial pressure Prediction during general anesthesia. This model combine standard Pharmokinetic model and machine learning regressors to model the pharmacodynamic.</p>
+										<span class="image"><img src="images/control.png" alt="" width="318" height="175" /></span>
+										<h3><strong>Prediction of clinical events</strong></h3>
+										<p>One subject of my postdoctoral work at LAMIH was the definition of the intraoperative hypotension problem. There was a debate about the validity of a clinical tool called the HPI, which claims to predict hypotension. Ultimately, this tool was not more effective than a simple threshold applied to the mean arterial pressure signal. However, it highlighted the need for a clear methodology to validate such tools, which became the goal of our work.</p>
 									</li>
 									<li>
-										<span class="icon major style5 fa-gem"></span>
-										<h3> Automated Drug Control </h3>
-										<p> We will </p>
+										<span class="image"><img src="images/refinement.png" alt="" width="318" height="175" /></span>
+										<h3><strong>Robust control for component design</strong></h3>
+										<p>I'm currently working on combining control theory with formal verification to preserve the control properties of networked systems subject to <em>refinement</em> operations. These operations represent topological changes in the network or changes in the systems' domains. We work within a hybrid framework in which software and physical systems are combined into cyber-physical systems.
+										</p>
 									</li>
 								</ul>
 								<footer class="major">
 									<ul class="actions special">
-										<li><a href="generic.html" class="button">Learn More</a></li>
+										<li><a href="https://cv.hal.science/bob-aubouin-pairault" class="button">See Publications</a></li>
 									</ul>
 								</footer>
 							</section>-->
@@ -123,19 +148,20 @@
 								</header>
 								<ul class="features">
 									<li>
-										<span class="icon major style5 fa-gem"></span>
+										<!-- <span class="icon major style5 fa-gem"></span> -->
 										<h3>Teaching</h3>
-										<p> I have been teaching in the Engineering school Polytech in Industrial Control nd Numerical Analysis.</p>
+										<p>I have taught 144 hours at Polytech and Ense3 engineering schools, covering industrial control, numerical analysis, nonlinear model predictive control, an introduction to control, and state-space modeling for control.</p>
 									</li>
 									<li>
-										<span class="icon major style5 fa-gem"></span>
-										<h3> Review</h3>
-										<p>I have reviewed papers from IFAC SafeProcess 22, IEEE RTSS Conferences and Automatica Journal.</p>
+										<!-- <span class="icon major style5 fa-gem"></span> -->
+										<h3>Peer review</h3>
+										<p>I have reviewed more than 25 papers for control-theory journals such as <em>Automatica</em> and <em>IEEE Transactions on Cybernetics</em>, as well as applied medical journals such as <em>Anesthesiology and Perioperative Science</em> and the <em>Journal of Clinical Anesthesia</em>.</p>
 									</li>
 									<li>
-										<span class="icon major style5 fa-gem"></span>
-										<h3>Lab Animation</h3>
-										<p>I'm currently the treasurer of the Gipsa-doc, the lab association to propose animation between non-permanent employees.</p>
+										<!-- <span class="icon major style5 fa-gem"></span> -->
+										<h3>Mentoring and other involvement</h3>
+										<p>I have mentored one master's thesis, two master's students, and two undergraduate interns.<br />
+											 At the laboratory level, I was elected to the Gipsa-Lab council for 2022-2023 and served as treasurer of the laboratory's non-permanent staff association during the same period.</p>
 									</li>
 								</ul>
 								<!--<footer class="major">
@@ -157,17 +183,18 @@
 							</ul>
 						</section>-->
 						<section>
-							<h2>Contact informations</h2>
+							<h2>Contact information</h2>
 							<dl class="alt">
 								<dt>Address</dt>
-								<dd> Office B264<br />
-									BP 46, Domaine Universitaire<br />
-									38400 Saint Martin d'Hères, France</dd>
+								<dd>
+									  Centre de recherche Inria de l'Université Grenoble Alpes<br />
+										655 Avenue de l’Europe - CS 90051<br />
+										38334 Montbonnot CEDEX, France</dd>
 								<dt>Email</dt>
-								<dd><a href="#">bob.aubouin-pairault@gipsa-lab.fr</a></dd>
+								<dd><a href="#">bob.aubouin--pairault at inria.fr</a></dd>
 							</dl>
 							<ul class="icons">
-								<li><a href="https://github.com/Bobepsa" class="icon brands fa-github alt"><span class="label">GitHub</span></a></li>
+								<li><a href="https://github.com/BobAubouin" class="icon brands fa-github alt"><span class="label">GitHub</span></a></li>
 							</ul>
 						</section>
 						<p class="copyright">&copy; Bob Aubouin--Pairault. Design: <a href="https://html5up.net">HTML5 UP</a>.</p>
